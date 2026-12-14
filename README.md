@@ -11,7 +11,7 @@ A collection of three end-to-end machine learning notebooks covering classificat
 ## Getting started
 
 ```bash
-git clone https://github.com/USERNAME/ml-projects.git
+git clone https://github.com/omniana868-svg/ml-projects.git
 cd ml-projects
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
